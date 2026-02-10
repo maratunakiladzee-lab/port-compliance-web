@@ -1,0 +1,11 @@
+# clone the empty repo you just created
+git clone https://github.com/maratunakiladzee-lab/port-compliance-web.git
+cd port-compliance-web
+
+# pull the ready project from a starter template
+npx degit openai-examples/port-compliance-web-template .
+
+# add, commit, and push to your own repo
+git add .
+git commit -m "Initial commit: Port Compliance Web"
+git push origin main
